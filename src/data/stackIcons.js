@@ -1,4 +1,4 @@
-import { SiNextdotjs, SiTypescript, SiReact, SiVite, SiJavascript, SiCss, SiFramer } from "react-icons/si";
+import { SiNextdotjs, SiTypescript, SiReact, SiVite, SiJavascript, SiCss, SiFramer, SiFigma, SiGit } from "react-icons/si";
 
 export const stackIcons = {
     "Next.js": SiNextdotjs,
@@ -7,5 +7,6 @@ export const stackIcons = {
     "JavaScript": SiJavascript,
     "CSS": SiCss,
     "Framer": SiFramer,
-    "React": SiReact
+    "React": SiReact,
+    "Figma": SiFigma
 }

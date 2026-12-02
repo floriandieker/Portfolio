@@ -28,26 +28,135 @@ main{
     text-decoration: none;
   }
 
+.project-links{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.project-link{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  border: 2px solid hsl(120, 97%, 31%);
+  border-radius: 50rem;
+  color: inherit;
+  font-weight: bold;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+a.project-link:hover,
+a.project-link:focus-visible{
+  background-color: hsl(120, 97%, 31%);
+  color: #fff;
+}
+
+.project-link-disabled{
+  border-color: #888;
+  color: #888;
+  opacity: 0.6;
+}
+
+.project-status{
+  margin: 0;
+  font-weight: bold;
+  font-style: italic;
+  opacity: 0.8;
+}
+
 .project-card{
   display: flex;
   flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+
+.project-card-details{
+ display: flex;
+ flex-direction: column;
+ gap: 0.5rem;
+}
+
+.project-card img{
+  width: 100%;
+  display: block;
+  max-height: 330px;
+
 }
 
 .project-grid{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 4rem;
+  padding: 0rem 2rem;
+}
+
+.project-header{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+ text-shadow:
+  2px 2px 13px #484848;
+}
+.project-header h2{
+  font-weight: 100;
+}
+
+.project-icon-home{
+max-width: 60px;
+max-height: 60px;
+}
+
+.project-icon-home img{
+  width: 100%;
+  height: auto;
+}
+
+.project-list-container{
+  display: flex;
+  width: 100%;
+  justify-content: left;
+  flex-direction: column;
+  gap: 5px;
+}
+.project-list-container h3{
+  font-size: inherit;
+  margin: 0;
 }
 
 .project-list{
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
+  padding-left:0.5rem;
 }
-
 .project-list li{
   display: flex;
   gap: 10px;
+}
+
+.tool-list{
+  display: flex;
+  gap: 5px;
+}
+
+.tool-list-column{
+  flex-direction: column;
+}
+
+.tool-list-row{
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.tool-list-row .project-list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding-left: 0;
 }
 
 .hero-section{
@@ -119,12 +228,10 @@ button{
   cursor: pointer;
 }
 
-h1{
-  color: hsl(120, 97%, 31%);
-}
 
 h1, h2 {
   font-family: "Ultra", serif;
+   color: hsl(120, 97%, 31%);
 }
 
 section{
@@ -183,6 +290,8 @@ section{
   display: flex;
   flex-direction: column;
   gap: 2;
+  align-items: center;
+  justify-content: center;
 }
 
 .footer-style{

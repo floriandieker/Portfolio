@@ -3,32 +3,42 @@ export const projects =[
     {
         slug: "itk-fanpage",
         title: "ITK-Fanpage",
-        short: "Website redesign of my local karate dojo",
+        icon: "/ITKIcon.png",
+        short: "A Fanpage of a VTuber I am supporting",
         description: "",
+        design: ["Figma"],
         stack: ["Next.js", "TypeScript"],
-        image: "",
-        github: "https://github.com/",
-        live: ""
+        image: "/ITK-Fan-Screenshot.png",
+        github: "jiojo",
+        liveLink: "jnknji",
+        released: "yes"
+
     },
     {
         slug: "honyaku",
         title: "Honyaku.com",
+        icon: "/Honyaku-Logo-v2.png",
         short: "A web app for managing your translation projects.",
         description: "",
+        design: [],
         stack: ["Next.js", "TypeScript"],
-        image: "",
-        github: "https://github.com/",
-        live: ""
+        image: "/Honyaku-Screenshot.png",
+        github: "jijoi",
+        liveLink: "iojio",
+        released: "no"
     },
     
     {
-        slug: "shuyuk-dojo-os",
+        slug: "shuyunkan-dojo-os",
         title: "Shuyunkan Dojo OS",
+        icon: "/shuyunkanIcon-v2.png",
         short: "Website redesign of my local karate dojo",
         description: "",
-        stack: ["Next.js", "TypeScript"],
-        image: "",
-        github: "https://github.com/",
-        live: ""
+        design: ["Figma"],
+        stack: [],
+        image: "/Shuyunkan-OS-Screenshot-fi2.png",
+        github: "",
+        liveLink: "",
+        released: "no"
     }
 ]

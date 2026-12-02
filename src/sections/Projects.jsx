@@ -1,35 +1,57 @@
-import { Link } from "react-router-dom"
 import { projects } from "../data/projects"
-import { stackIcons } from "../data/stackIcons"
+import ToolList from "../components/ToolList"
+import { SiGithub } from "react-icons/si";
+import { SquareArrowUpRightExit } from "lucide-react";
+
 export default function Projects(){
     return(
     <section id="my-projects">
-        <h1 className="project-titel">My Projects</h1>
+        <h1 className="project-title">My Projects</h1>
         <div className="project-grid">
             {projects.map((project) => (
-                <Link
-                key={project.slug}
-                to={`/projects/${project.slug}`}
-                className="project-card">
-                    <div>
-                        <img src={project.image} alt={`screenshot of ${project.title}`} />
+                <div className="project-card" key={project.slug}>
+                    <img src={project.image} alt={`Screenshot of ${project.title}`} />
+                    <div className="project-header">
+                        <div className="project-icon-home">
+                            <img src={project.icon} alt={project.title}/>
+                        </div>
                         <h2>{project.title}</h2>
-                        <p>{project.short}</p>
-                        <ul className="project-list">
-                        {project.stack.map((stackIcon) =>{
-                            const Icon = stackIcons[stackIcon]
-                            return(
-                            <li key = {stackIcon}>
-                                <div>
-                                {Icon && <Icon aria-hidden="true" />}
-                                </div>
-                                <span>{stackIcon}</span>
-                            </li>
-                            )
-                        })}
-                        </ul>
                     </div>
-                </Link>
+                    <div className="project-card-details">
+                        <p>{project.short}</p>
+                        <div className="project-list-container">
+                            <ToolList items={project.design}>Designed with:</ToolList>
+                            <ToolList items={project.stack}>Built with:</ToolList>
+                            {(!project.github || !project.liveLink) && (
+                            <p className="project-status">Work in Progress...</p>
+                            )}
+                            <div className="project-links">
+                                {project.github ? (
+                                <a className="project-link" href={project.github} target="_blank" rel="noopener noreferrer">
+                                    <SiGithub aria-hidden="true" />
+                                    <span>GitHub</span>
+                                </a>
+                                ) : (
+                                <span className="project-link project-link-disabled" aria-disabled="true">
+                                    <SiGithub aria-hidden="true" />
+                                    <span>GitHub</span>
+                                </span>
+                                )}
+                                {project.liveLink ? (
+                                <a className="project-link" href={project.liveLink} target="_blank" rel="noopener noreferrer">
+                                    <SquareArrowUpRightExit size={16} aria-hidden="true" />
+                                    <span>{project.released === "yes" ? "Visit Website" : "Live Demo"}</span>
+                                </a>
+                                ) : (
+                                <span className="project-link project-link-disabled" aria-disabled="true">
+                                    <SquareArrowUpRightExit size={16} aria-hidden="true" />
+                                    <span>{project.released === "yes" ? "Visit Website" : "Live Demo"}</span>
+                                </span>
+                                )}
+                            </div>
+                        </div>
+                    </div>
+                </div>
             ))}
         </div>
     </section>
