@@ -1,4 +1,4 @@
-import { stackIcons } from "../data/stackIcons"
+import { stackIcons, stackColors } from "../data/stackIcons"
 
 export default function ToolList({ items, children, direction = "row" }){
     if (!items || items.length === 0) return null
@@ -6,13 +6,17 @@ export default function ToolList({ items, children, direction = "row" }){
     return(
         <div className={`tool-list tool-list-${direction}`}>
             <h3>{children}</h3>
-            <ul className="project-list">
+            <ul className="tool-items">
                 {items.map((item) => {
                     const Icon = stackIcons[item]
                     return(
-                    <li key={item}>
+                    <li key={item} data-tool={item}>
                         <div>
-                            {Icon && <Icon aria-hidden="true" />}
+                            {typeof Icon === "string" ? (
+                                <img className="tool-icon-img" src={Icon} alt="" aria-hidden="true" />
+                            ) : Icon && (
+                                <Icon aria-hidden="true" color={stackColors[item]} />
+                            )}
                         </div>
                         <span>{item}</span>
                     </li>

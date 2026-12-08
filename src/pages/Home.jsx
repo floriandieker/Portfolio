@@ -12,9 +12,7 @@ export default function Home(){
             <section id="about">
                 <About />
             </section>
-            <section id="skills">
-                <Skills />
-            </section>
+            <Skills />
             <section id="contact">
                 <Contact />
             </section>

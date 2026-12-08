@@ -7,10 +7,12 @@ import NotFound from './pages/NotFound'
 import ProjectDetail from './pages/ProjectDetail'
 import Impressum from './pages/Impressum'
 import Datenschutz from './pages/Datenschutz'
+import ScrollToTop from './components/ScrollToTop'
 
 function App() {
   return (
     <>
+     <ScrollToTop />
      <Header />
      <main>
      <Routes>

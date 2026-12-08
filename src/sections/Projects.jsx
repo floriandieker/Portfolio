@@ -11,47 +11,49 @@ export default function Projects(){
             {projects.map((project) => (
                 <div className="project-card" key={project.slug}>
                     <img src={project.image} alt={`Screenshot of ${project.title}`} />
-                    <div className="project-header">
-                        <div className="project-icon-home">
-                            <img src={project.icon} alt={project.title}/>
+                    <div className="project-card-details-container">
+                        <div className="project-header">
+                            <div className="project-icon-home">
+                                <img src={project.icon} alt={project.title}/>
+                            </div>
+                            <h2>{project.title}</h2>
                         </div>
-                        <h2>{project.title}</h2>
-                    </div>
-                    <div className="project-card-details">
-                        <p>{project.short}</p>
-                        <div className="project-list-container">
-                            <ToolList items={project.design}>Designed with:</ToolList>
-                            <ToolList items={project.stack}>Built with:</ToolList>
-                            {(!project.github || !project.liveLink) && (
-                            <p className="project-status">Work in Progress...</p>
-                            )}
-                            <div className="project-links">
-                                {project.github ? (
-                                <a className="project-link" href={project.github} target="_blank" rel="noopener noreferrer">
-                                    <SiGithub aria-hidden="true" />
-                                    <span>GitHub</span>
-                                </a>
-                                ) : (
-                                <span className="project-link project-link-disabled" aria-disabled="true">
-                                    <SiGithub aria-hidden="true" />
-                                    <span>GitHub</span>
-                                </span>
+                        <div className="project-card-details">
+                            <p>{project.short}</p>
+                            <div className="project-createt-with-container">
+                                <ToolList items={project.design}>Designed with:</ToolList>
+                                <ToolList items={project.stack} direction="grid">Built with:</ToolList>
+                                {(!project.github || !project.liveLink) && (
+                                <p className="project-status">Work in Progress...</p>
                                 )}
-                                {project.liveLink ? (
-                                <a className="project-link" href={project.liveLink} target="_blank" rel="noopener noreferrer">
-                                    <SquareArrowUpRightExit size={16} aria-hidden="true" />
-                                    <span>{project.released === "yes" ? "Visit Website" : "Live Demo"}</span>
-                                </a>
-                                ) : (
-                                <span className="project-link project-link-disabled" aria-disabled="true">
-                                    <SquareArrowUpRightExit size={16} aria-hidden="true" />
-                                    <span>{project.released === "yes" ? "Visit Website" : "Live Demo"}</span>
-                                </span>
-                                )}
+                            </div>
+                                <div className="project-links-container">
+                                    {project.github ? (
+                                    <a className="project-link" href={project.github} target="_blank" rel="noopener noreferrer">
+                                        <SiGithub aria-hidden="true" />
+                                        <span>GitHub</span>
+                                    </a>
+                                    ) : (
+                                    <span className="project-link project-link-disabled" aria-disabled="true">
+                                        <SiGithub aria-hidden="true" />
+                                        <span>GitHub</span>
+                                    </span>
+                                    )}
+                                    {project.liveLink ? (
+                                    <a className="project-link" href={project.liveLink} target="_blank" rel="noopener noreferrer">
+                                        <SquareArrowUpRightExit size={16} aria-hidden="true" />
+                                        <span>{project.released === "yes" ? "Visit Website" : "Live Demo"}</span>
+                                    </a>
+                                    ) : (
+                                    <span className="project-link project-link-disabled" aria-disabled="true">
+                                        <SquareArrowUpRightExit size={16} aria-hidden="true" />
+                                        <span>{project.released === "yes" ? "Visit Website" : "Live Demo"}</span>
+                                    </span>
+                                    )}
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div>
             ))}
         </div>
     </section>

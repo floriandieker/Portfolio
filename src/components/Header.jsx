@@ -20,6 +20,11 @@ export default function Header(){
                             </a>
                         </li>
                         <li>
+                            <a href="/#skills"> 
+                                Skills
+                            </a>
+                        </li>
+                        <li>
                             <a href="/#contact"> 
                                 Contact
                             </a>
