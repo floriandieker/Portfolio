@@ -763,3 +763,8 @@ text-decoration: underline 5px;
     padding-top: 5rem;
   }
 }
+
+/* ---------- Landscape (phones and tablets turned sideways) ---------- */
+@media (orientation: landscape) and (max-width: 1366px){
+  .hero-section, section{ scroll-margin-top: 100px; }
+}
