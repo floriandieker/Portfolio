@@ -9,9 +9,7 @@ export default function Home(){
         <>
             <Hero />
             <Projects />
-            <section id="about">
-                <About />
-            </section>
+            <About />
             <Skills />
             <section id="contact">
                 <Contact />

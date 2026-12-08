@@ -142,7 +142,7 @@ max-height: 60px;
   display: flex;
   width: 100%;
   flex-direction: column;
-  gap: 5px;
+  gap: 1rem;
 }
 .project-createt-with-container h3{
   font-size: inherit;
@@ -224,15 +224,9 @@ max-height: 60px;
   align-items: center;
 }
 
-@media (max-width: 768px){
-  .tool-list-grid .tool-items{
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 .hero-section, section{
   scroll-margin-top: 20px;
-  height: 100vh;
+  min-height: 100vh;
 }
 
 .hero-section{
@@ -457,12 +451,6 @@ text-decoration: underline 5px;
   display: flex;
 }
 
-@media (max-width: 768px){
-  .footer-style{
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
 
 .legal-page{
   max-width: calc(70ch + 4rem);
@@ -514,11 +502,6 @@ text-decoration: underline 5px;
   gap: 0.5rem 2rem;
 }
 
-@media (max-width: 768px){
-  .skills-grid{
-    grid-template-columns: auto;
-  }
-}
 
 .contact-text{
   margin: 0;
@@ -596,4 +579,185 @@ text-decoration: underline 5px;
   font-weight: 600;
   border-left: 4px solid var(--primary-color);
   padding-left: 1rem;
+}
+
+/* =========================================
+   Responsive
+   Tablet: max-width 1024px
+   Mobile: max-width 640px
+   ========================================= */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px){
+  h1{ font-size: 48px; }
+
+  section{ gap: 4rem; }
+
+  /* Hero */
+  .hero-container{
+    padding: 2.5rem;
+    margin: 0 1.5rem;
+  }
+  .hero-img-container{
+    width: 260px;
+    height: 230px;
+  }
+  .hero-container p{
+    font-size: 28px;
+    padding: 1rem;
+  }
+  .hero-button{ font-size: 24px; }
+
+  /* Projects */
+  .project-grid{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+  .tool-list-grid .tool-items{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px){
+  h1{ font-size: 36px; }
+
+  section h1{ text-decoration-thickness: 3px; }
+
+  .hero-section, section{ scroll-margin-top: 80px; }
+
+  section{ gap: 2.5rem; }
+
+  main{ gap: 60px; }
+
+  /* Header: full width bar */
+  .header-style{
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    max-width: none;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 8px 20px;
+    border-radius: 0;
+  }
+  .header-style img{
+    display: block;
+    height: 40px;
+    width: auto;
+  }
+  .header-style ul{
+    gap: 12px;
+    font-size: 1rem;
+  }
+
+  /* Hero */
+  .hero-section{ padding: 6rem 0 2rem; }
+  .hero-container{
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    margin: 0 1rem;
+  }
+  .hero-img-container{
+    width: 200px;
+    height: 180px;
+  }
+  .hero-container p{
+    font-size: 22px;
+    padding: 0;
+    text-align: center;
+  }
+  .hero-button{
+    font-size: 20px;
+    padding: 12px 20px;
+  }
+  .hero-button:hover{ scale: 1.05; }
+
+  /* Projects */
+  .project-grid{
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+  .tool-list-grid{
+    align-items: flex-start;
+  }
+  .project-links-container .project-link{
+    font-size: 0.85rem;
+    padding: 0.35rem 0.75rem;
+  }
+
+  /* About */
+  .about-text{
+    padding: 0 1rem;
+    font-size: 1rem;
+  }
+
+  /* Skills */
+  .skills-grid{
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+
+  /* Contact */
+  .contact-text{
+    font-size: 1.1rem;
+    padding: 0 1rem;
+  }
+  .contact-button{
+    font-size: 1.1rem;
+    padding: 0.8rem 1.4rem;
+  }
+
+  /* Footer */
+  .footer-style{
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem 1rem;
+  }
+
+  /* Legal pages */
+  .legal-page{ padding: 5rem 1rem 2rem; }
+}
+
+/* ---------- Mobile landscape (phone turned sideways) ---------- */
+@media (orientation: landscape) and (max-height: 500px){
+  .hero-section{
+    padding: 5rem 0 1.5rem;
+    gap: 1rem;
+  }
+  .hero-container{
+    flex-direction: row;
+    gap: 1.5rem;
+    padding: 1.25rem 2rem;
+    margin: 0 1rem;
+  }
+  .hero-profile{ gap: 0.6rem; }
+  .hero-img-container{
+    width: 170px;
+    height: 150px;
+  }
+  .hero-socials svg{
+    width: 24px;
+    height: 24px;
+  }
+  .hero-container p{
+    font-size: 24px;
+    padding: 0;
+    text-align: left;
+  }
+  .hero-button{
+    font-size: 18px;
+    padding: 12px 22px;
+  }
+  .hero-button:hover{ scale: 1.05; }
+}
+
+/* ---------- Tablet portrait ---------- */
+@media (min-width: 641px) and (max-width: 1024px) and (orientation: portrait){
+  .hero-section{
+    min-height: 75vh;
+    padding-top: 5rem;
+  }
 }
