@@ -591,6 +591,8 @@ text-decoration: underline 5px;
 @media (max-width: 1024px){
   h1{ font-size: 48px; }
 
+  .hero-section, section{ scroll-margin-top: 100px; }
+
   section{ gap: 4rem; }
 
   /* Hero */
