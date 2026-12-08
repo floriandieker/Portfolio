@@ -11,9 +11,7 @@ export default function Home(){
             <Projects />
             <About />
             <Skills />
-            <section id="contact">
-                <Contact />
-            </section>
+            <Contact />
         </>
     )
 }

@@ -23,7 +23,7 @@ export default function Contact(){
     }
 
     return(
-    <>
+    <section id="contact">
         <h1>Contact</h1>
         <p className="contact-text">
             Got a project in mind or just a question? <br />
@@ -53,6 +53,6 @@ export default function Contact(){
                 </li>
             ))}
         </ul>
-    </>
+    </section>
     )
 }
