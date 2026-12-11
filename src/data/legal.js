@@ -3,7 +3,7 @@ export const legal = {
     street: "Hülsedamm 19",
     city: "49626 Bippen",
     country: "Deutschland",
-    email: "florian.dieker@gmx.net",
+    email: "florian.dieker.digital@gmail.com",
     hosting: {
         name: "Vercel Inc.",
         address: "440 N Barranca Avenue #4133, Covina, CA 91723, USA",
