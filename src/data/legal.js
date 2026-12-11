@@ -1,6 +1,6 @@
 export const legal = {
     name: "Florian Dieker",
-    street: "Hülsedamm 19",
+    street: "Huelsedamm 19",
     city: "49626 Bippen",
     country: "Deutschland",
     email: "florian.dieker.digital@gmail.com",
