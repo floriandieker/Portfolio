@@ -9,8 +9,8 @@ export const projects =[
         design: ["Figma"],
         stack: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma", "Neon"],
         image: "/ITK-Fan-Screenshot.png",
-        github: "jiojo",
-        liveLink: "jnknji",
+        github: "",
+        liveLink: "https://itk-fanpage.vercel.app/en",
         released: "yes"
 
     },
@@ -23,8 +23,8 @@ export const projects =[
         design: [],
         stack: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma", "Neon"],
         image: "/Honyaku-Screenshot.png",
-        github: "jijoi",
-        liveLink: "iojio",
+        github: "https://github.com/floriandieker/Honyaku",
+        liveLink: "https://honyaku-peach.vercel.app/",
         released: "no"
     },
     
