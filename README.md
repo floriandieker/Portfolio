@@ -14,7 +14,7 @@ Personal portfolio website of Florian Dieker, a junior frontend developer from O
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [ITK-Fanpage](https://itk-fanpage.vercel.app/en) | Fan page for a VTuber | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
+| [ITK-Fanpage](https://itk-fanpage.vercel.app/en) | Fan page for a VTuber. This project is under active development, so the code is private. I'm happy to give insight on request. | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
 | [Honyaku.com](https://github.com/floriandieker/Honyaku) | Web app for managing translation projects | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
 | Shuyunkan Dojo OS | Website redesign for my karate dojo (work in progress) | Figma |
 

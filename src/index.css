@@ -88,6 +88,10 @@ a.project-link:focus-visible{
   opacity: 0.8;
 }
 
+.project-status-note{
+  font-weight: normal;
+}
+
 .project-card{
   display: flex;
   flex-direction: column;

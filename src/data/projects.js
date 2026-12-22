@@ -10,6 +10,7 @@ export const projects =[
         stack: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma", "Neon"],
         image: "/ITK-Fan-Screenshot.png",
         github: "",
+        codeNote: "This project is under active development, so the code is private. I'm happy to give insight on request.",
         liveLink: "https://itk-fanpage.vercel.app/en",
         released: "yes"
 

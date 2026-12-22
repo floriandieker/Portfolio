@@ -14,6 +14,7 @@ export default function ProjectDetail(){
         <section>
             <h1>{project.title}</h1>
             <p>{project.description || project.short}</p>
+            {project.codeNote && <p className="project-status project-status-note">{project.codeNote}</p>}
             {project.github && (
             <div className="git">
                 <a href={project.github} target="_blank" rel="noopener noreferrer">

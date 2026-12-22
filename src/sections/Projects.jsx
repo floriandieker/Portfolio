@@ -23,7 +23,9 @@ export default function Projects(){
                             <div className="project-createt-with-container">
                                 <ToolList items={project.design}>Designed with:</ToolList>
                                 <ToolList items={project.stack} direction="grid">Built with:</ToolList>
-                                {(!project.github || !project.liveLink) && (
+                                {project.codeNote ? (
+                                <p className="project-status project-status-note">{project.codeNote}</p>
+                                ) : (!project.github || !project.liveLink) && (
                                 <p className="project-status">Work in Progress...</p>
                                 )}
                             </div>
