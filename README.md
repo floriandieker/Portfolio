@@ -1,16 +1,67 @@
-# React + Vite
+# Portfolio – Florian Dieker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Persönliche Portfolio-Website von Florian Dieker, Junior Frontend Developer aus Osnabrück. Die Seite stellt meine Projekte, Skills und Kontaktmöglichkeiten vor.
 
-Currently, two official plugins are available:
+## Tech-Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [React 19](https://react.dev/) mit [Vite](https://vite.dev/)
+- [React Router](https://reactrouter.com/) für das Routing
+- [Lucide](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/) für Icons
+- Schriften: Inter (variable) und Ultra via [Fontsource](https://fontsource.org/)
+- ESLint für Linting
 
-## React Compiler
+## Projekte im Portfolio
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Projekt | Beschreibung | Stack |
+| --- | --- | --- |
+| [ITK-Fanpage](https://itk-fanpage.vercel.app/en) | Fanpage für einen VTuber | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
+| [Honyaku.com](https://github.com/floriandieker/Honyaku) | Web-App zur Verwaltung von Übersetzungsprojekten | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
+| Shuyunkan Dojo OS | Redesign der Website meines Karate-Dojos (in Arbeit) | Figma |
 
-## Expanding the ESLint configuration
+## Lokal starten
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Voraussetzung: [Node.js](https://nodejs.org/) (aktuelle LTS-Version)
+
+```bash
+git clone https://github.com/floriandieker/Portfolio.git
+cd Portfolio
+npm install
+npm run dev
+```
+
+Die Seite läuft anschließend unter `http://localhost:5173`.
+
+## Scripts
+
+| Befehl | Beschreibung |
+| --- | --- |
+| `npm run dev` | Startet den Dev-Server mit Hot Reload |
+| `npm run build` | Erstellt den Produktions-Build in `dist/` |
+| `npm run preview` | Zeigt den Produktions-Build lokal an |
+| `npm run lint` | Prüft den Code mit ESLint |
+
+## Projektstruktur
+
+```
+public/            Bilder, Icons, Favicons
+src/
+├── components/    Wiederverwendbare Komponenten (Header, Footer, Projectcard, …)
+├── data/          Inhalte: Projekte, Skills, Stack-Icons, Rechtstexte
+├── pages/         Seiten: Home, Projekt-Detail, Impressum, Datenschutz, 404
+├── sections/      Abschnitte der Startseite: Hero, About, Projects, Skills, Contact
+├── App.jsx        Routing
+└── main.jsx       Einstiegspunkt
+```
+
+## Routen
+
+| Pfad | Seite |
+| --- | --- |
+| `/` | Startseite |
+| `/projects/:slug` | Projekt-Detailseite |
+| `/impressum` | Impressum |
+| `/datenschutz` | Datenschutzerklärung |
+
+## Neues Projekt hinzufügen
+
+Projekte werden in [`src/data/projects.js`](src/data/projects.js) gepflegt. Ein neuer Eintrag braucht u. a. `slug`, `title`, `icon`, `short`, `stack`, `image`, `github`, `liveLink` und `released`. Bilder gehören nach `public/`.
