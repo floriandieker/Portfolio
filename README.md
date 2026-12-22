@@ -1,26 +1,26 @@
 # Portfolio – Florian Dieker
 
-Persönliche Portfolio-Website von Florian Dieker, Junior Frontend Developer aus Osnabrück. Die Seite stellt meine Projekte, Skills und Kontaktmöglichkeiten vor.
+Personal portfolio website of Florian Dieker, a junior frontend developer from Osnabrück. It showcases my projects, skills and ways to get in touch.
 
-## Tech-Stack
+## Tech Stack
 
-- [React 19](https://react.dev/) mit [Vite](https://vite.dev/)
-- [React Router](https://reactrouter.com/) für das Routing
-- [Lucide](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/) für Icons
-- Schriften: Inter (variable) und Ultra via [Fontsource](https://fontsource.org/)
-- ESLint für Linting
+- [React 19](https://react.dev/) with [Vite](https://vite.dev/)
+- [React Router](https://reactrouter.com/) for routing
+- [Lucide](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/) for icons
+- Fonts: Inter (variable) and Ultra via [Fontsource](https://fontsource.org/)
+- ESLint for linting
 
-## Projekte im Portfolio
+## Featured Projects
 
-| Projekt | Beschreibung | Stack |
+| Project | Description | Stack |
 | --- | --- | --- |
-| [ITK-Fanpage](https://itk-fanpage.vercel.app/en) | Fanpage für einen VTuber | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
-| [Honyaku.com](https://github.com/floriandieker/Honyaku) | Web-App zur Verwaltung von Übersetzungsprojekten | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
-| Shuyunkan Dojo OS | Redesign der Website meines Karate-Dojos (in Arbeit) | Figma |
+| [ITK-Fanpage](https://itk-fanpage.vercel.app/en) | Fan page for a VTuber | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
+| [Honyaku.com](https://github.com/floriandieker/Honyaku) | Web app for managing translation projects | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon |
+| Shuyunkan Dojo OS | Website redesign for my karate dojo (work in progress) | Figma |
 
-## Lokal starten
+## Getting Started
 
-Voraussetzung: [Node.js](https://nodejs.org/) (aktuelle LTS-Version)
+Requirement: [Node.js](https://nodejs.org/) (current LTS version)
 
 ```bash
 git clone https://github.com/floriandieker/Portfolio.git
@@ -29,39 +29,39 @@ npm install
 npm run dev
 ```
 
-Die Seite läuft anschließend unter `http://localhost:5173`.
+The site will then be available at `http://localhost:5173`.
 
 ## Scripts
 
-| Befehl | Beschreibung |
+| Command | Description |
 | --- | --- |
-| `npm run dev` | Startet den Dev-Server mit Hot Reload |
-| `npm run build` | Erstellt den Produktions-Build in `dist/` |
-| `npm run preview` | Zeigt den Produktions-Build lokal an |
-| `npm run lint` | Prüft den Code mit ESLint |
+| `npm run dev` | Starts the dev server with hot reload |
+| `npm run build` | Creates the production build in `dist/` |
+| `npm run preview` | Serves the production build locally |
+| `npm run lint` | Lints the code with ESLint |
 
-## Projektstruktur
+## Project Structure
 
 ```
-public/            Bilder, Icons, Favicons
+public/            Images, icons, favicons
 src/
-├── components/    Wiederverwendbare Komponenten (Header, Footer, Projectcard, …)
-├── data/          Inhalte: Projekte, Skills, Stack-Icons, Rechtstexte
-├── pages/         Seiten: Home, Projekt-Detail, Impressum, Datenschutz, 404
-├── sections/      Abschnitte der Startseite: Hero, About, Projects, Skills, Contact
+├── components/    Reusable components (Header, Footer, Projectcard, …)
+├── data/          Content: projects, skills, stack icons, legal texts
+├── pages/         Pages: Home, project detail, Impressum, Datenschutz, 404
+├── sections/      Home page sections: Hero, About, Projects, Skills, Contact
 ├── App.jsx        Routing
-└── main.jsx       Einstiegspunkt
+└── main.jsx       Entry point
 ```
 
-## Routen
+## Routes
 
-| Pfad | Seite |
+| Path | Page |
 | --- | --- |
-| `/` | Startseite |
-| `/projects/:slug` | Projekt-Detailseite |
-| `/impressum` | Impressum |
-| `/datenschutz` | Datenschutzerklärung |
+| `/` | Home |
+| `/projects/:slug` | Project detail page |
+| `/impressum` | Legal notice (Impressum) |
+| `/datenschutz` | Privacy policy (Datenschutz) |
 
-## Neues Projekt hinzufügen
+## Adding a Project
 
-Projekte werden in [`src/data/projects.js`](src/data/projects.js) gepflegt. Ein neuer Eintrag braucht u. a. `slug`, `title`, `icon`, `short`, `stack`, `image`, `github`, `liveLink` und `released`. Bilder gehören nach `public/`.
+Projects are maintained in [`src/data/projects.js`](src/data/projects.js). A new entry needs, among others, `slug`, `title`, `icon`, `short`, `stack`, `image`, `github`, `liveLink` and `released`. Images go into `public/`.
